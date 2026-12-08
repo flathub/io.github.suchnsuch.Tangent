@@ -31,7 +31,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/suchnsuch/Tangent
-        tag: tangent-v0.13.0-alpha.5
+        tag: tangent-v0.13.0-alpha.6
       - type: script
         dest-filename: run.sh
         commands:
